@@ -40,4 +40,3 @@ This app allows users to search for recipes and view detailed cooking instructio
 
 ### 3. Run the Project
 Open `index.html` in your browser
-
