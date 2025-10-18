@@ -33,7 +33,7 @@ This app allows users to search for recipes and view detailed cooking instructio
 **Follow these simple steps to run the project locally:**
 
 ### 1. Clone the repository
-`git clone `
+`git clone https://github.com/kajalSaini0017/Recipe-Search-Project.git`
 
 ### 2. Navigate into the folder
 `cd Recipe-Search-Project`
